@@ -19,3 +19,9 @@ df.head()
 
 total_crashes = df['total'].to_numpy()
 print("NumPy Array - total_crashes:\n", total_crashes[:10])
+
+# 2. Create a Series for alcohol-related crashes (alcohol). (5 M) 
+
+alcohol_series = df["alcohol"]
+print("\nAlcohol Series:\n", alcohol_series.head())
+print("Type:", type(alcohol_series))

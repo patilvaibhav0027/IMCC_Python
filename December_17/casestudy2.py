@@ -25,3 +25,21 @@ print("NumPy Array - total_crashes:\n", total_crashes[:10])
 alcohol_series = df["alcohol"]
 print("\nAlcohol Series:\n", alcohol_series.head())
 print("Type:", type(alcohol_series))
+
+# 3. Check for missing values and fill missing entries in not_distracted using the column mean. (5 M)
+missing = df.isnull().sum()
+print(missing)
+
+mean_nd = df["not_distracted"].mean()
+df["not_distracted"] = df["not_distracted"].fillna(mean_nd)
+
+# 4. Rows where speeding > median
+high_speeding = df[df["speeding"] > df["speeding"].median()]
+print(high_speeding)
+
+# 5. Scatter plot: alcohol vs speeding
+plt.scatter(df["speeding"], df["alcohol"])
+plt.xlabel("Speeding")
+plt.ylabel("Alcohol")
+plt.title("Alcohol vs Speeding")
+plt.show()

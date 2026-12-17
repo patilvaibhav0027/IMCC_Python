@@ -1,0 +1,25 @@
+# Case Study 1: Problem Statement
+
+# Using the Tips dataset:
+# 1. Extract total bill and tip as NumPyarrays. (2 M)
+# 2. Detect missing values in tip and total bill. (5 M)
+# 3. Fill missing tip with the median. (5 M)
+# 4. Rank customers by tip percentage. (5 M)
+# 5. Scatter plot: total bill vs tip. (8 M)
+
+# %pip install seaborn
+
+import numpy
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+#load the tips dataset
+tips=sns.load_dataset('tips')
+
+#1. Extract total_bill and tip as NumPy arrays. (2 M)
+
+total_bill_np = tips['total_bill'].to_numpy()
+tip_np = tips['tip'].to_numpy()
+print("NumPy Array - total_bill;\n", total_bill_np[:10])
+print("NumPy Array - tip: \n", tip_np[:10])

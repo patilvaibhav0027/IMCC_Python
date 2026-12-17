@@ -1,0 +1,12 @@
+string
+string functions/methods
+practice
+
+list
+
+
+Dictonary 
+keys are mutable and values are immutable
+how to create a Dictonary, calulations, how to add values, can we change exisiting values, 
+flag?
+
